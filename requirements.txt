@@ -109,6 +109,7 @@ terminado==0.18.1
 threadpoolctl==3.8.0
 tinycss2==1.5.1
 tornado==6.6.2
+tqdm==4.67.1
 traitlets==5.16.1
 truststore==0.10.5
 typing-inspection==0.4.5
